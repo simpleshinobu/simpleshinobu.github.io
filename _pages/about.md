@@ -17,7 +17,7 @@ My research lies at the intersection of **multimodal AI**, **autonomous agents**
 
 <!-- Dates are approximate update months; nearby acceptance announcements are grouped under the later month. -->
 
-- **[2026.12]** Three papers accepted: one at AAAI 2026 and two at ICLR 2026.
+- **[2026.12]** Three papers accepted: one at AAAI 2027 and two at ICLR 2027.
 - **[2026.10]** Two papers accepted: one at BIBM 2026 and one in *Bioinformatics*.
 - **[2026.05]** Three papers accepted at ICML 2026: Intrinsic Gradient Suppression, Universal GRN Inference, and HeRL for LLM Exploration.
 - **[2026.02]** Three papers accepted at CVPR 2026: CCCaption, Spatial Transcriptomics Pretraining, and VLM Self-Critical Inference.
