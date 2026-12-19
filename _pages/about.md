@@ -11,7 +11,7 @@ I am a Postdoctoral Researcher (Assistant Research Fellow) at the [CAS Computer 
 
 **Contact:** jxqi **[AT]** cnic **[DOT]** cn
 
-My research lies at the intersection of **multimodal AI**, **autonomous agents**, and **biological foundation models**. I am broadly interested in building intelligent systems that can understand, reason, and evolve — from vision-language models and visual reasoning to self-evolving agents and large-scale biological pretraining.
+My research lies at the intersection of multimodal AI, autonomous agents, and biological foundation models. I am broadly interested in building intelligent systems that can understand, reason, and evolve — from vision-language models and visual reasoning to self-evolving agents and large-scale biological pretraining.
 
 ## News
 
